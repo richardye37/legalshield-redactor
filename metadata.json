@@ -1,0 +1,5 @@
+{
+  "name": "LegalShield AI Redactor",
+  "description": "A browser-based legal document desensitization tool using Gemini 2.5 Flash. Supports PDF and DOCX, offering contextual redaction (replacing names with placeholders) and document reconstruction.",
+  "requestFramePermissions": []
+}
